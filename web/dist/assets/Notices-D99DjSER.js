@@ -1,0 +1,1 @@
+import{N as t}from"./NoticeList-B8614BPF.js";import{a,h as o,w as r,b as s,r as c}from"./index-C-E2gyYu.js";const l={__name:"Notices",setup(n){return(_,p)=>{const e=c("PageCard");return a(),o(e,{title:"通知"},{default:r(()=>[s(t)]),_:1})}}};export{l as default};

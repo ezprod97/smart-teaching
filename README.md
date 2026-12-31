@@ -20,9 +20,11 @@ cmake --build build
 A browser version with separate admin, teacher and student logins. The C++ program is the back end: every page calls `TeachingSystem` through a small hand-written HTTP/JSON server, and each page shows a tag naming the data structure that answered it.
 
 ```bash
-cd web && npm install && npm run build && cd ..   # once, and after changing web/src (needs Node.js 20.19+)
+cmake -S . -B build && cmake --build build        # build the C++ program
 ./build/smart_teaching --serve                    # then open http://localhost:8088
 ```
+
+The built pages are included in `web/dist`, so Node.js is not needed to run the program. After changing `web/src`, rebuild them with `cd web && npm install && npm run build` (Node.js 20.19+).
 
 While working on the pages, keep `--serve` running and start `npm run dev` in `web/` as well, then open <http://localhost:5173> (changes appear at once).
 

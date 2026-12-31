@@ -7,5 +7,4 @@ data/outbox_*.txt
 *.o
 *.exe
 node_modules/
-web/dist/
 .DS_Store
