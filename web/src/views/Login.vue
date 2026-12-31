@@ -45,4 +45,6 @@ h1 { color: #fff; font-weight: 500; letter-spacing: 0.1em; margin: 0; }
 .badge { width: 110px; height: 110px; margin: -76px auto 20px; border-radius: 50%; background: #fff; color: var(--bar); display: grid; place-items: center; box-shadow: 0 0 10px rgb(0 0 0 / 20%); }
 .roles { margin: 0 auto; }
 .buttons { text-align: right; }
+h1 { text-align: center; }
+@media (max-width: 600px) { h1 { font-size: 22px; letter-spacing: 1px; } }
 </style>

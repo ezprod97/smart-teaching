@@ -1,4 +1,4 @@
-# Web GUI for the Smart Teaching system — design
+# Web GUI for the Smart Teaching Management System — design
 
 Date: 2026-12-28. Status: ready for approval.
 

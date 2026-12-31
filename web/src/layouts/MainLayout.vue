@@ -62,4 +62,9 @@ async function logout() {
 .toggle { width: 100%; border: 0; background: transparent; color: var(--sage); height: 36px; cursor: pointer; }
 .main { background: var(--page); padding: 20px; }
 .crumb { margin-bottom: 16px; }
+/* Small windows: shorten the title with … and leave out the user name */
+.brand { min-width: 0; margin-right: 16px; }
+.brand span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.who { flex-shrink: 0; }
+@media (max-width: 600px) { .who > span { display: none; } .brand { font-size: 15px; } }
 </style>

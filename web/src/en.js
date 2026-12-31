@@ -1,7 +1,7 @@
 // English for every interface text. Keys are the Chinese texts used in the pages and sent by the server.
 export const EN = {
   // general
-  智慧教学管理系统: 'Smart Teaching System', 管理员: 'Admin', 教师: 'Teacher', 学生: 'Student', 退出: 'Log out', 首页: 'Home', 展开菜单: 'Expand menu', 收起菜单: 'Collapse menu',
+  智慧教学管理系统: 'Smart Teaching Management System', 管理员: 'Admin', 教师: 'Teacher', 学生: 'Student', 退出: 'Log out', 首页: 'Home', 展开菜单: 'Expand menu', 收起菜单: 'Collapse menu',
   保存: 'Save', 取消: 'Cancel', 重置: 'Reset', 查询: 'Search', 刷新: 'Refresh', 提交: 'Submit', 发送: 'Send', 操作: 'Actions', 详情: 'Details', 编辑: 'Edit', 编号: 'ID', 名称: 'Name', 类型: 'Type', 状态: 'Status',
   已保存: 'Saved', 已提交: 'Submitted', 数据结构: 'Data structure', 结束: 'End', 周: 'weeks', 人数: 'Students', '{n} 周': '{n} weeks',
   // login
