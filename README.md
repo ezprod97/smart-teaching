@@ -5,6 +5,10 @@ C++17, no external libraries. **Every data structure is written by hand** in `in
 
 ## Build and run
 
+You need CMake 3.14+ and a C++17 compiler. Run every command from the project folder (the one with `CMakeLists.txt`).
+
+**Windows:** see [RUN_ON_WINDOWS.md](RUN_ON_WINDOWS.md) for what to install and the exact steps. The commands below are for macOS and Linux.
+
 ```bash
 cmake -S . -B build
 cmake --build build
@@ -40,7 +44,7 @@ Changes are saved to `data/` at once. Do not run the terminal menu and `--serve`
 
 `bash scripts/smoke.sh` starts a temporary server and checks the main routes.
 
-On Windows, open the folder in Visual Studio or CLion (CMake project). Run `chcp 65001` first so the console prints Chinese.
+On Windows, follow [RUN_ON_WINDOWS.md](RUN_ON_WINDOWS.md).
 
 ## Requirements → features
 
